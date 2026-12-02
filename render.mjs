@@ -21,7 +21,7 @@ const CHROME =
 // Entrant data. MELODY_NO is the Prelude Pass tokenId shown as "Melody No.".
 // >>> SWAP THIS ONE LINE when the real number lands: const MELODY_NO = "1234";
 // ---------------------------------------------------------------------------
-const MELODY_NO = "0000";
+const MELODY_NO = "861";
 
 // The entrant's eight notes (C major pentatonic, derived from the wallet
 // address by the public Open Score recipe). step = diatonic steps above C4,
