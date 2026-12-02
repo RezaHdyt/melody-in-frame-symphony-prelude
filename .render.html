@@ -1,0 +1,121 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;width:1024px;height:1024px;overflow:hidden;background:#0a1128}
+svg{display:block;width:1024px;height:1024px}
+</style></head><body><svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e1a3d"/>
+      <stop offset="35%" stop-color="#0a1128"/>
+      <stop offset="100%" stop-color="#060b20"/>
+    </linearGradient>
+    <radialGradient id="glowTop" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#26408c" stop-opacity="0.55"/>
+      <stop offset="62%" stop-color="#26408c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7e08a"/>
+      <stop offset="55%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a37f1d"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f0d47a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d47a"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- hall backdrop -->
+  <rect width="1024" height="1024" fill="url(#bgGrad)"/>
+  <rect width="1024" height="1024" fill="url(#glowTop)"/>
+
+  <!-- programme frame -->
+  <rect x="28" y="28" width="968" height="968" fill="none" stroke="#d4af37" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="40" y="40" width="944" height="944" fill="none" stroke="#d4af37" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- masthead -->
+  <text x="515" y="112" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="19" letter-spacing="6" fill="#a9b4d8">PRELUDE · RHAPSODY No. 1</text>
+  <text x="520" y="196" text-anchor="middle" font-family="'Noto Serif', serif" font-size="86" font-weight="700" letter-spacing="16" fill="url(#goldGrad)">SYMPHONY</text>
+  <line x1="392" y1="228" x2="632" y2="228" stroke="#d4af37" stroke-opacity="0.5" stroke-width="1.2"/>
+  <rect x="505" y="221" width="14" height="14" fill="#d4af37" transform="rotate(45 512 228)"/>
+
+  <!-- the Your Melody card -->
+  <rect x="92" y="262" width="840" height="610" rx="18" fill="#111c42" stroke="#d4af37" stroke-opacity="0.55" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="110" y="262" width="804" height="2" fill="url(#hairGrad)"/>
+
+  <text x="140" y="338" font-family="'Noto Serif', serif" font-size="46" font-weight="600" fill="#f0d47a">Your Melody</text>
+  <rect x="140" y="354" width="64" height="3" rx="1.5" fill="url(#barGrad)"/>
+  <rect x="756" y="300" width="128" height="34" rx="17" fill="none" stroke="#d4af37" stroke-width="1.2"/>
+  <text x="820" y="322" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="14" letter-spacing="2" fill="#f0d47a">EIGHT NOTES</text>
+
+  <!-- tempo: 1 beat = 0.45 s -->
+  <ellipse cx="318" cy="390" rx="6.5" ry="4.8" fill="#d4af37" transform="rotate(-16 318 390)"/>
+  <line x1="324" y1="389" x2="324" y2="358" stroke="#d4af37" stroke-width="2.4"/>
+  <text x="336" y="396" font-family="'Noto Sans', sans-serif" font-size="21" fill="#a9b4d8">= 133</text>
+
+  <!-- staff -->
+  <line x1="140" y1="430" x2="884" y2="430" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1.6"/>
+    <line x1="140" y1="456" x2="884" y2="456" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1.6"/>
+    <line x1="140" y1="482" x2="884" y2="482" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1.6"/>
+    <line x1="140" y1="508" x2="884" y2="508" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1.6"/>
+    <line x1="140" y1="534" x2="884" y2="534" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1.6"/>
+  <text x="152" y="552" font-family="'Noto Music', serif" font-size="112" fill="#d4af37">𝄞</text>
+  <line x1="876" y1="430" x2="876" y2="534" stroke="#d4af37" stroke-opacity="0.8" stroke-width="2"/>
+  <rect x="880" y="430" width="5" height="104" fill="#d4af37" opacity="0.8"/>
+    <line x1="238.5727272727273" y1="420" x2="238.5727272727273" y2="511" stroke="#d4af37" stroke-width="3.2"/><ellipse cx="250.77272727272728" cy="417" rx="17" ry="12.5" fill="#f0d47a" opacity="0.5" filter="url(#glow)" transform="rotate(-16 250.77272727272728 417)"/><ellipse cx="250.77272727272728" cy="417" rx="13.5" ry="9.8" fill="#f0d47a" transform="rotate(-16 250.77272727272728 417)"/>
+    <line x1="296.1181818181818" y1="420" x2="296.1181818181818" y2="511" stroke="#d4af37" stroke-width="3.2"/><ellipse cx="308.3181818181818" cy="417" rx="17" ry="12.5" fill="#f0d47a" opacity="0.5" filter="url(#glow)" transform="rotate(-16 308.3181818181818 417)"/><ellipse cx="308.3181818181818" cy="417" rx="13.5" ry="9.8" fill="#f0d47a" transform="rotate(-16 308.3181818181818 417)"/>
+    <line x1="406.8363636363636" y1="492" x2="406.8363636363636" y2="401" stroke="#d4af37" stroke-width="3.2"/><ellipse cx="394.6363636363636" cy="495" rx="13.5" ry="9.8" fill="#d4af37" transform="rotate(-16 394.6363636363636 495)"/>
+    <line x1="484.72727272727275" y1="560" x2="534.7272727272727" y2="560" stroke="#d4af37" stroke-opacity="0.85" stroke-width="2.4"/><line x1="521.9272727272728" y1="557" x2="521.9272727272728" y2="466" stroke="#d4af37" stroke-width="3.2"/><ellipse cx="509.72727272727275" cy="560" rx="13.5" ry="9.8" fill="#d4af37" transform="rotate(-16 509.72727272727275 560)"/>
+    <line x1="608.2454545454545" y1="505" x2="608.2454545454545" y2="414" stroke="#d4af37" stroke-width="3.2"/><path d="M 608.2454545454545 414 C 613.2454545454545 416 635.2454545454545 423 637.2454545454545 437 C 638.2454545454545 449 628.2454545454545 460 613.2454545454545 466 C 624.2454545454545 451 620.2454545454545 436 608.2454545454545 429 Z" fill="#d4af37"/><ellipse cx="596.0454545454545" cy="508" rx="13.5" ry="9.8" fill="#d4af37" transform="rotate(-16 596.0454545454545 508)"/>
+    <line x1="641.3909090909091" y1="472" x2="641.3909090909091" y2="563" stroke="#d4af37" stroke-width="3.2"/><path d="M 641.3909090909091 563 C 646.3909090909091 561 668.3909090909091 554 670.3909090909091 540 C 671.3909090909091 528 661.3909090909091 517 646.3909090909091 511 C 657.3909090909091 526 653.3909090909091 541 641.3909090909091 548 Z" fill="#d4af37"/><ellipse cx="653.5909090909091" cy="469" rx="13.5" ry="9.8" fill="#d4af37" transform="rotate(-16 653.5909090909091 469)"/>
+    <line x1="727.7090909090908" y1="446" x2="727.7090909090908" y2="537" stroke="#d4af37" stroke-width="3.2"/><ellipse cx="739.9090909090909" cy="443" rx="13.5" ry="9.8" fill="#d4af37" transform="rotate(-16 739.9090909090909 443)"/>
+    <line x1="838.4272727272728" y1="505" x2="838.4272727272728" y2="414" stroke="#d4af37" stroke-width="3.2"/><path d="M 838.4272727272728 414 C 843.4272727272728 416 865.4272727272728 423 867.4272727272728 437 C 868.4272727272728 449 858.4272727272728 460 843.4272727272728 466 C 854.4272727272728 451 850.4272727272728 436 838.4272727272728 429 Z" fill="#d4af37"/><ellipse cx="826.2272727272727" cy="508" rx="13.5" ry="9.8" fill="#d4af37" transform="rotate(-16 826.2272727272727 508)"/>
+    <path d="M 238.5727272727273 511 L 299.3181818181818 511 L 299.3181818181818 502 L 238.5727272727273 502 Z" fill="#d4af37"/>
+
+  <!-- note names -->
+  <text x="140" y="628" font-family="'Noto Sans', sans-serif" font-size="15" letter-spacing="3" fill="#a9b4d8">NOTES</text>
+  <text x="884" y="628" text-anchor="end" font-family="'Noto Sans', sans-serif" font-size="14" fill="#a9b4d8">bar = note length</text>
+    <text x="250.77272727272728" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">G5</text>
+    <text x="308.3181818181818" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">G5</text>
+    <text x="394.6363636363636" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">A4</text>
+    <text x="509.72727272727275" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">C4</text>
+    <text x="596.0454545454545" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">G4</text>
+    <text x="653.5909090909091" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">C5</text>
+    <text x="739.9090909090909" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">E5</text>
+    <text x="826.2272727272727" y="664" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="36" font-weight="700" fill="#f0d47a">G4</text>
+    <rect x="232.93363636363637" y="678" width="35.67818181818182" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+    <rect x="290.4790909090909" y="678" width="35.67818181818182" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+    <rect x="358.9581818181818" y="678" width="71.35636363636364" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+    <rect x="474.0490909090909" y="678" width="71.35636363636364" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+    <rect x="578.2063636363636" y="678" width="35.67818181818182" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+    <rect x="635.7518181818182" y="678" width="35.67818181818182" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+    <rect x="704.2309090909091" y="678" width="71.35636363636364" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+    <rect x="808.3881818181818" y="678" width="35.67818181818182" height="5" rx="2.5" fill="#d4af37" opacity="0.5"/>
+
+  <line x1="140" y1="712" x2="884" y2="712" stroke="#d4af37" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- melody number -->
+  <text x="512" y="758" text-anchor="middle" font-family="'Noto Serif', serif" font-size="48" font-weight="600" fill="#f0d47a">Melody No. 0000</text>
+  <text x="514" y="784" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="15" letter-spacing="4" fill="#a9b4d8">PRELUDE PASS</text>
+
+  <!-- play button, as on the card -->
+  <rect x="407" y="800" width="210" height="40" rx="10" fill="url(#btnGrad)"/>
+  <text x="512" y="826" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="17" font-weight="600" fill="#141414">▶ Play my melody</text>
+
+  <!-- footer -->
+  <text x="512" y="916" text-anchor="middle" font-family="'Noto Serif', serif" font-style="italic" font-size="24" fill="#f0d47a">Open Score — every note on-chain</text>
+  <text x="512" y="946" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="16" fill="#a9b4d8">symphony-opus.pages.dev · C major pentatonic · 1 beat = 0.45 s</text>
+</svg></body></html>
